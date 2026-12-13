@@ -2,7 +2,7 @@
 
 Aplicação web responsiva (SPA) desenvolvida em React e TypeScript para apresentar minha trajetória na Engenharia da Computação, habilidades técnicas e projetos desenvolvidos, integrando consumo dinâmico de repositórios via API pública do GitHub e alternância de tema claro/escuro.
 
-🔗 **Acesse o projeto online:** [Clique aqui para acessar o Deploy]([https://SEU-LINK-DA-VERCEL-OU-NETLIFY.app](https://portfolio-react-vercel-1kti.vercel.app))
+🔗 **Acesse o projeto online:** https://portfolio-react-vercel-1kti.vercel.app
 
 ---
 
