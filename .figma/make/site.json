@@ -1,0 +1,10 @@
+{
+  "description": "Showcase your engineering projects with a sleek dark-themed portfolio featuring individual project pages and skill stacks, designed for professionals.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
