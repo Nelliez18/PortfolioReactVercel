@@ -56,7 +56,7 @@ Aplicação web responsiva (SPA) desenvolvida em React e TypeScript para apresen
 
 1. **Clone o repositório:**
    ```bash
-   git clone https://github.com](https://github.com/Nelliez18/PortfolioReactVercel
+   git clone https://github.com/Nelliez18/PortfolioReactVercel
    ```
 2. **Acesse a pasta do projeto:**
    ```bash
